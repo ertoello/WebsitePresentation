@@ -18,17 +18,38 @@ const LearningLayout = () => {
     }
   };
 
-  return (
-    <div className="h-screen grid grid-cols-2">
-      <LeftPanel
-        slide={slides[currentSlide]}
-        current={currentSlide}
-        total={slides.length}
-        next={next}
-        prev={prev}
-      />
+  // 🔥 HITUNG PROGRESS
+  const progress = ((currentSlide + 1) / slides.length) * 100;
 
-      <RightPanel slide={slides[currentSlide]} />
+  return (
+    <div className="h-screen w-full flex flex-col">
+
+      {/* 🔥 PROGRESS BAR ATAS */}
+      <div className="w-full h-2 bg-gray-200">
+        <div
+          className="h-full bg-blue-400 transition-all duration-500 ease-in-out"
+          style={{ width: `${progress}%` }}
+        />
+      </div>
+
+      {/* 🔥 CONTENT */}
+      <div className="flex flex-1 overflow-hidden">
+
+        <div className="flex-1 h-full">
+          <LeftPanel
+            slide={slides[currentSlide]}
+            current={currentSlide}
+            total={slides.length}
+            next={next}
+            prev={prev}
+          />
+        </div>
+
+        <div className="flex-1 h-full">
+          <RightPanel slide={slides[currentSlide]} />
+        </div>
+
+      </div>
     </div>
   );
 };

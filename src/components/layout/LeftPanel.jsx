@@ -5,9 +5,8 @@ import SlideNavigation from "../left/SlideNavigation";
 const LeftPanel = ({ slide, current, total, next, prev }) => {
   return (
     <div className="flex flex-col h-screen border-r">
-
       {/* HEADER (FIXED) */}
-      <LeftHeader title={slide.title} />
+      <LeftHeader title={slide.title} subtitle={slide.subtitle} />
 
       {/* CONTENT (SCROLL) */}
       <div className="flex-1 overflow-y-auto bg-gray-50">

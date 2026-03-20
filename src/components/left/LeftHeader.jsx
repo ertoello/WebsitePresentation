@@ -1,12 +1,14 @@
-const LeftHeader = ({ title }) => {
+const LeftHeader = ({ title, subtitle }) => {
   return (
-    <div className="p-1 border-b bg-white">
-      <h1 className="text-2xl font-bold text-gray-800">
-        {title}
-      </h1>
-      <p className="text-sm text-gray-500 mt-1">
-        Pelajari pola dalam kehidupan sehari-hari
-      </p>
+    <div className="p-3 border-b bg-white">
+      <h1 className="text-2xl font-bold text-gray-800">{title}</h1>
+
+      {/* 🔥 SUBTITLE DINAMIS */}
+      {subtitle && (
+        <p className="text-lg font-semibold text-purple-600 text-center">
+          {subtitle}
+        </p>
+      )}
     </div>
   );
 };

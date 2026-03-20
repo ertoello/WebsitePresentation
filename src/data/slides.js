@@ -1,8 +1,36 @@
 export const slides = [
   {
     title: "Mengenal Pola",
+    subtitle: "Siap belajar pola?",
     left: {
-      subtitle: "Siap menjadi ahli pola?",
+      images: [
+        "https://picsum.photos/seed/tech/300/200",
+        "https://picsum.photos/seed/design/300/200",
+        "https://picsum.photos/seed/village/300/200",
+      ],
+
+      sections: [
+        {
+          type: "text",
+          content: "Pola ada di kehidupan sehari-hari.",
+        },
+        {
+          type: "list",
+          title: "Contoh Pola:",
+          items: [
+            "Motif batik",
+            "Jadwal sekolah",
+            "Nada lagu",
+            "Algoritma sederhana",
+          ],
+        },
+        {
+          type: "box",
+          variant: "blue",
+          title: "💡 Fakta Menarik",
+          content: "Manusia mengenali pola sejak kecil.",
+        },
+      ],
     },
     right: {
       title: "Apa Itu Pola?",
@@ -46,20 +74,12 @@ export const slides = [
         {
           type: "list",
           title: "Contoh Pola:",
-          items: [
-            "Motif batik berulang",
-            "Jadwal sekolah",
-            "Nada lagu",
-          ],
+          items: ["Motif batik berulang", "Jadwal sekolah", "Nada lagu"],
         },
         {
           type: "list",
           title: "Contoh Acak:",
-          items: [
-            "Lemparan koin",
-            "Undian",
-            "Posisi random game",
-          ],
+          items: ["Lemparan koin", "Undian", "Posisi random game"],
         },
       ],
     },
