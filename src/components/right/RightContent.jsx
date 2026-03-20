@@ -41,14 +41,31 @@ const RightContent = ({ data }) => {
         if (section.type === "list") {
           return (
             <div key={index}>
-              <h3 className="font-semibold mb-2">
+              <h3 className="font-semibold mb-3 text-gray-800">
                 {section.title}
               </h3>
-              <ul className="list-disc ml-5 space-y-1 text-gray-700">
+
+              {/* 🔥 GRID IMAGE CARD */}
+              <div className="grid grid-cols-2 gap-3">
                 {section.items.map((item, i) => (
-                  <li key={i}>{item}</li>
+                  <div
+                    key={i}
+                    className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition"
+                  >
+                    {/* IMAGE */}
+                    <img
+                      src={`https://picsum.photos/300/200?random=${i + 1}`}
+                      alt="img"
+                      className="w-full h-[100px] object-cover"
+                    />
+
+                    {/* TEXT */}
+                    <div className="p-3 text-sm text-gray-700 text-center">
+                      {item}
+                    </div>
+                  </div>
                 ))}
-              </ul>
+              </div>
             </div>
           );
         }

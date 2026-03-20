@@ -1,12 +1,16 @@
 export const slides = [
   {
-    title: "Mengenal Pola",
     subtitle: "Siap belajar pola?",
     left: {
       images: [
         "https://picsum.photos/seed/tech/300/200",
         "https://picsum.photos/seed/design/300/200",
         "https://picsum.photos/seed/village/300/200",
+      ],
+      caption: [
+        "teknologi",
+        "Design Grafis",
+        "Kampung",
       ],
 
       sections: [
@@ -59,7 +63,6 @@ export const slides = [
   },
 
   {
-    title: "Pola vs Acak",
     left: {
       subtitle: "Bandingkan keduanya",
     },

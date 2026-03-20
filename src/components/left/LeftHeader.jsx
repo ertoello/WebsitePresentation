@@ -1,7 +1,7 @@
 const LeftHeader = ({ title, subtitle }) => {
   return (
     <div className="p-3 border-b bg-white">
-      <h1 className="text-2xl font-bold text-gray-800">{title}</h1>
+      <h1 className="text-2xl font-bold text-gray-800">Mengenal Pola</h1>
 
       {/* 🔥 SUBTITLE DINAMIS */}
       {subtitle && (
